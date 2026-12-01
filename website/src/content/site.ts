@@ -408,7 +408,7 @@ const de: Content = {
       },
       items: [
         {
-          title: "Zertifizierter Ordnungscoach (i.A.)",
+          title: "Zertifizierter Ordnungscoach",
           inTraining: true,
           issuer: "Akademie der Ordnung",
           note: "Zertifizierte Ausbildung in professioneller Ordnungsbegleitung — Methodik, Kundenprozess und praktische Umsetzung.",
@@ -676,7 +676,7 @@ const en: Content = {
       },
       items: [
         {
-          title: "Certified Organizing Coach (in training)",
+          title: "Certified Organizing Coach",
           inTraining: true,
           issuer: "Akademie der Ordnung",
           note: "Certified training in professional organizing — methodology, client process and hands-on implementation.",
