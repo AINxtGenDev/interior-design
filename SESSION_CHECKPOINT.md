@@ -41,7 +41,7 @@
   Danach im bestehenden Gmail-basierten Workspace-Konto die Custom-Email-Einrichtung fortsetzen; bei erneutem Fehler Supportfall **76454656** eskalieren.
   **Ab 27.10.2026 kostenpflichtig:** Starter Flexibel, 1 Nutzer, 8,10 €/Monat zzgl. anwendbarer Steuern. Vorher Status prüfen.
 
-## Ordnungscoach ohne „(i.A.)“ / „(in training)“ + Version 2.6 (2026-12-01, Nutzerauftrag per zwei Screenshots „please remove (i. A.)“ / „please remove (in training)“) — committet, Merge nach `main` + Live-Prüfung folgen
+## Ordnungscoach ohne „(i.A.)“ / „(in training)“ + Version 2.6 (2026-12-01, Nutzerauftrag per zwei Screenshots „please remove (i. A.)“ / „please remove (in training)“) — **LIVE** (`83c7d49`, nach `main` gemerged, Deploy `46589967463` success; live `/` + `/en/`: Titel ohne Zusatz, Version 2.6)
 
 - `website/src/content/site.ts`: DE „Zertifizierter Ordnungscoach“, EN „Certified Organizing Coach“ (Zusätze entfernt).
 - `handout/claudia-plessl-uebersicht.html`: Titel gleich angepasst (Handout bleibt auf Website-Stand; nur lokal).
